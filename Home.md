@@ -18,11 +18,11 @@
 
 ### 3.2 Ajuste el generador de funciones, para que proporcione una señal de 20 Vpp a una frecuencia de 2.5 Khz.
 
-![image](https://user-images.githubusercontent.com/105696051/185658206-5aeaf786-64dc-4c68-8807-d1a439a31644.png)
+![image](https://user-images.githubusercontent.com/105696051/185663923-6bdefb1b-6136-464a-8a00-b5cad97821ee.png)
 
 ### 3.3 Conecte el osciloscopio al resistor de carga RL. Observe la señal que aparece en el osciloscopio.
 
-![image](https://user-images.githubusercontent.com/105696051/185659320-5ebe657e-6084-416a-b794-d504d85cad94.png)
+![image](https://user-images.githubusercontent.com/105696051/185663754-5410826c-75cf-4677-922b-94590254d4c5.png)
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
 
