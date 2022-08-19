@@ -10,6 +10,8 @@
 
 ## 2. MARCO TEÓRICO 
 
+![Untitled (23)](https://user-images.githubusercontent.com/105671364/185673882-2d90bb7f-2e31-43f7-a137-785e9e2c31eb.jpg)
+
 
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
 ### 3.1 Implemente el circuito que se muestra en la figura 7.1.
