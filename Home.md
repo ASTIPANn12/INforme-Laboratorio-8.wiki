@@ -31,12 +31,18 @@ considerar las graficas que presenta el osciloscopio.
 
 1.- ¿Cuántas divisiones por cuadro abarca la amplitud pico de la señal de salida?
 Hay 2.3 divisiones por cuadro 
+
 2.- ¿En qué valor está posicionada la perilla VOLTS/DIV? 3 v/div
+
 3.-¿Cuántas divisiones por cuadro abarca un ciclo completo de la señal de salida? 3.9 div
+
 4.- ¿En qué valor está posicionada la perilla TIME/DIV?  O.1 ms/div
+
 5.-¿Cuál es la amplitud de voltaje y el periodo de la señal que aparece en la pantalla
 del osciloscopio?
+
 ![image](https://user-images.githubusercontent.com/105671364/185668618-72ea7012-5c11-405a-a4f0-a48e5cf5625d.png)
+
 6.- Determine la frecuencia natural (Hz) y la frecuencia angular (rad/s) de la señal de
 salida.
 
