@@ -22,7 +22,7 @@
 
 ### 3.3 Conecte el osciloscopio al resistor de carga RL. Observe la señal que aparece en el osciloscopio.
 
-![image](https://user-images.githubusercontent.com/105696051/185663754-5410826c-75cf-4677-922b-94590254d4c5.png)
+![image](https://user-images.githubusercontent.com/105696051/185664681-209098b1-8ec6-4607-a50b-9e10a86f2c7c.png)
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
 
