@@ -11,7 +11,6 @@
 
 ![Untitled (23)](https://user-images.githubusercontent.com/105671364/185673882-2d90bb7f-2e31-43f7-a137-785e9e2c31eb.jpg)
 
-
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
 ### 3.1 Implemente el circuito que se muestra en la figura 7.1.
 
@@ -31,13 +30,20 @@ precedentes cada vez que conteste las preguntas. Para las lecturas de los valore
 considerar las graficas que presenta el osciloscopio.
 
 1.- ¿Cuántas divisiones por cuadro abarca la amplitud pico de la señal de salida?
+
 Hay 2.3 divisiones por cuadro 
 
-2.- ¿En qué valor está posicionada la perilla VOLTS/DIV? 3 v/div
+2.- ¿En qué valor está posicionada la perilla VOLTS/DIV?
 
-3.-¿Cuántas divisiones por cuadro abarca un ciclo completo de la señal de salida? 3.9 div
+3 v/div
 
-4.- ¿En qué valor está posicionada la perilla TIME/DIV?  O.1 ms/div
+3.-¿Cuántas divisiones por cuadro abarca un ciclo completo de la señal de salida? 
+
+3.9 div
+
+4.- ¿En qué valor está posicionada la perilla TIME/DIV?  
+
+O.1 ms/div
 
 5.-¿Cuál es la amplitud de voltaje y el periodo de la señal que aparece en la pantalla
 del osciloscopio?
