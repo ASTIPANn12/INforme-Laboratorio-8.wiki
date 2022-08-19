@@ -2,13 +2,27 @@
 
 ## 1. OBJETIVOS 
 ### 1.1 Objetivo General:
+* Comprobar experimentalmente las características y el funcionamiento de las señales senoidales mediante un análisis practico y teórico a través de una simulación de medida con la ayuda del DCACLAB.
 
 ### 1.2 Objetivos Específicos:
+* Analizar el comportamiento de la señal senoidal en el circuito propuesto utilizando un osciloscopio y un multímetro digital.
+* Explicar el concepto fundamental de ondas senoidales.
 
 ## 2. MARCO TEÓRICO 
 
 
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
+### 3.1 Implemente el circuito que se muestra en la figura 7.1.
+
+![image](https://user-images.githubusercontent.com/105696051/185657114-976b2f39-9a26-44f7-88cb-514a1e910132.png)
+
+### 3.2 Ajuste el generador de funciones, para que proporcione una señal de 20 Vpp a una frecuencia de 2.5 Khz.
+
+![image](https://user-images.githubusercontent.com/105696051/185658206-5aeaf786-64dc-4c68-8807-d1a439a31644.png)
+
+### 3.3 Conecte el osciloscopio al resistor de carga RL. Observe la señal que aparece en el osciloscopio.
+
+![image](https://user-images.githubusercontent.com/105696051/185659187-c2d20d5b-6f8d-4c52-a1aa-fdf63c35a1c8.png)
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
 
@@ -20,4 +34,3 @@
 ## 7. BIBLIOGRAFÍA:
 * Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación.
 * https://drive.google.com/file/d/15UCq2JrPEKKB8SwajlmtTcE07nMiowaK/view
-
