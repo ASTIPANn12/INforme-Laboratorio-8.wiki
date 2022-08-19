@@ -1,5 +1,4 @@
-# Informe Laboratorio 7
-
+# Informe Laboratorio 8
 ## 1. OBJETIVOS 
 ### 1.1 Objetivo General:
 * Comprobar experimentalmente las características y el funcionamiento de las señales senoidales mediante un análisis practico y teórico a través de una simulación de medida con la ayuda del DCACLAB.
