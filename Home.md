@@ -24,6 +24,25 @@
 
 ![image](https://user-images.githubusercontent.com/105696051/185664681-209098b1-8ec6-4607-a50b-9e10a86f2c7c.png)
 
+### 8.5.4. Responda las siguientes preguntas:
+NOTA: Todas las preguntas son relacionadas, por lo que debe considerar las respuestas
+precedentes cada vez que conteste las preguntas. Para las lecturas de los valores debe
+considerar las graficas que presenta el osciloscopio.
+
+1.- ¿Cuántas divisiones por cuadro abarca la amplitud pico de la señal de salida?
+Hay 2.3 divisiones por cuadro 
+2.- ¿En qué valor está posicionada la perilla VOLTS/DIV? 3 v/div
+3.-¿Cuántas divisiones por cuadro abarca un ciclo completo de la señal de salida? 3.9 div
+4.- ¿En qué valor está posicionada la perilla TIME/DIV?  O.1 ms/div
+5.-¿Cuál es la amplitud de voltaje y el periodo de la señal que aparece en la pantalla
+del osciloscopio?
+![image](https://user-images.githubusercontent.com/105671364/185668618-72ea7012-5c11-405a-a4f0-a48e5cf5625d.png)
+6.- Determine la frecuencia natural (Hz) y la frecuencia angular (rad/s) de la señal de
+salida.
+
+![image](https://user-images.githubusercontent.com/105671364/185668808-47c40fa3-e244-4008-b912-fc9003126702.png)
+
+
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
 
 * Con el multímetro digital mida el voltaje de salida en RL: 
