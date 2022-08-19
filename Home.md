@@ -28,7 +28,7 @@
 
 ## 5. VIDEO 
 
-https://www.youtube.com/watch?v=rm1fhGu8PFw
+https://youtu.be/-UG6OYXIuAs
 
 ## 6. CONCLUSIONES 
 * La onda sinusoidal con respecto al análisis de circuitos, es la representación gráfica del cambio del voltaje o la corriente con respecto al tiempo.
