@@ -28,7 +28,7 @@
 
 * Con el multímetro digital mida el voltaje de salida en RL: 
 
-![image](https://user-images.githubusercontent.com/105696051/185663027-875850aa-96e2-436a-861f-bd6c48f1f2b7.png)
+![image](https://user-images.githubusercontent.com/105696051/185664087-e012668d-4737-490c-ae69-669bfede819f.png)
 
 ## 5. VIDEO 
 
