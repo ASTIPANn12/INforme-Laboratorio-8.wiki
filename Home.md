@@ -48,13 +48,13 @@ salida.
 
 ![image](https://user-images.githubusercontent.com/105671364/185668808-47c40fa3-e244-4008-b912-fc9003126702.png)
 
-
-## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
-
-* Con el multímetro digital mida el voltaje de salida en RL: 
+7.-  Con el multímetro digital mida el voltaje de salida en RL: 
 
 ![image](https://user-images.githubusercontent.com/105696051/185665015-c77c4980-4ac8-40f9-bedf-e59cf73a6371.png)
 
+8.- Compare el voltaje medido en el punto 8.5.5. y el obtenido en el punto 8.5.7.
+¿Coincide? ¿Por que?
+ No coinciden  tanto el voltaje dado por el osciloscopio como del multímetro, ya que el multímetro me da un valor eficaz es decir el valor rms y el osciloscopio me da el valor pico. ya que si se quiere obtener el Valor del osciloscopi se debe emplear la formula del Vrms= Vp(0.707) obteniendo un Vp de 6.83 del osciloscopio.
 ## 5. VIDEO 
 
 https://youtu.be/-UG6OYXIuAs
