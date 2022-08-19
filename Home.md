@@ -26,6 +26,10 @@
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
 
+* Con el multímetro digital mida el voltaje de salida en RL: 
+
+![image](https://user-images.githubusercontent.com/105696051/185663027-875850aa-96e2-436a-861f-bd6c48f1f2b7.png)
+
 ## 5. VIDEO 
 
 https://youtu.be/-UG6OYXIuAs
